@@ -1,7 +1,3 @@
-# Esta es la wiki para el proyecto de Tesis
-
-## Endpoints que tiene el API
-
 ### Categorías
 
 - GET -> /api/categories
